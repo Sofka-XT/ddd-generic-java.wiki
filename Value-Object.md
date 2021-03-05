@@ -1,4 +1,3 @@
-## Value Objects
 Uno de los conceptos más importantes del DDD táctico es el objeto de valor. Este es también el bloque de construcción de DDD que más utilizo en proyectos que no son de DDD, y espero que después de leer esto, tú también lo hagas.
 
 Un objeto de valor es un objeto cuyo valor es importante. Esto significa que dos objetos de valor con el mismo valor exacto pueden considerarse el mismo objeto de valor y, por lo tanto, son intercambiables. Por esta razón, los objetos de valor siempre deben hacerse inmutables. En lugar de cambiar el estado del objeto de valor, lo reemplaza con una nueva instancia. Para objetos de valor complejo, considere usar el patrón de construcción o esencia.
